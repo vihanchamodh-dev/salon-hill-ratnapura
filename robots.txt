@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vihanchamodh-dev.github.io/salon-hill-ratnapura/sitemap.xml
